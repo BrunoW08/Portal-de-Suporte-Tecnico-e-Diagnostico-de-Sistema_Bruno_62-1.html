@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Portal Avançado de Suporte Técnico e Diagnóstico de Sistemas</title>
+</head>
+
+<body id="topo">
+
+    <header>
+        <h1>Portal Avançado de Suporte Técnico e Diagnóstico de Sistemas</h1>
+
+        <p>
+            Sistema interno para monitoramento, análise e abertura de chamados técnicos.
+        </p>
+    </header>
+
+    <nav>
+        <h2>Menu de Navegação</h2>
+
+        <ul>
+            <li><a href="#infraestrutura">Infraestrutura</a></li>
+            <li><a href="#formulario">Abrir Chamado</a></li>
+            <li><a href="#tabela">Controle de Chamados</a></li>
+            <li><a href="#documentacao">Documentação Técnica</a></li>
+            <li><a href="#faq">FAQ Técnico</a></li>
+            <li><a href="#links">Links Externos</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <section id="infraestrutura">
+
+            <h2>Painel de Infraestrutura</h2>
+
+            <article>
+
+                <h3>Servidor Web Principal</h3>
+
+                <p>
+                    O servidor principal hospeda aplicações corporativas internas e serviços de autenticação.
+                </p>
+
+                <h4>Status do Sistema</h4>
+
+                <p>
+                    <mark>Alerta crítico:</mark>
+                    utilização elevada de memória RAM detectada.
+                </p>
+
+               <p>Uso atual da CPU:</p>
+
+<meter
+    value="0.82"
+    min="0"
+    max="1">
+    82%
+</meter>
+
+<p>Progresso do atendimento do incidente:</p>
+
+<progress value="70" max="100">
+    70%
+</progress>
+
+            </article>
+
+            <article>
+
+                <h3>Monitoramento de Rede</h3>
+
+                <p>
+                    O setor de infraestrutura identificou perda de pacotes em segmentos internos da rede.
+                </p>
+
+                <figure>
+
+                    <img
+                        src="Rack de servidores.webp"
+                        alt="Rack de servidores instalado em ambiente corporativo"
+                        width="500">
+
+                    <figcaption>
+                        Rack principal do datacenter corporativo.
+                    </figcaption>
+
+                </figure>
+
+            </article>
+
+        </section>
+
+        <section id="formulario">
+
+            <h2>Abertura de Chamado Técnico</h2>
+
+            <form>
+
+                <fieldset>
+
+                    <legend>Dados do Usuário</legend>
+
+                    <p>
+                        <label for="nome">Nome:</label>
+                        <input type="text" id="nome" name="nome" required>
+                    </p>
+
+                    <p>
+                        <label for="email">E-mail:</label>
+                        <input type="email" id="email" name="email" required>
+                    </p>
+
+                    <p>
+                        <label for="ip">Endereço IP:</label>
+                        <input
+                            type="text"
+                            id="ip"
+                            name="ip"
+                            pattern="^(?:[0-9]{1,3}\.){3}[0-9]{1,3}$"
+                            placeholder="192.168.0.1">
+                    </p>
+
+                    <p>
+                        <label for="data">Data do problema:</label>
+                        <input type="date" id="data" name="data">
+                    </p>
+
+                </fieldset>
+
+                <fieldset>
+
+                    <legend>Detalhes do Problema</legend>
+
+                    <p>Prioridade:</p>
+
+                    <input type="radio" id="baixa" name="prioridade" value="baixa">
+                    <label for="baixa">Baixa</label>
+
+                    <input type="radio" id="media" name="prioridade" value="media">
+                    <label for="media">Média</label>
+
+                    <input type="radio" id="alta" name="prioridade" value="alta">
+                    <label for="alta">Alta</label>
+
+                    <p>
+                        <label for="tipo">Tipo de problema:</label>
+                    </p>
+
+                    <select id="tipo" name="tipo">
+
+                        <optgroup label="Hardware">
+                            <option>Memória RAM</option>
+                            <option>HD ou SSD</option>
+                            <option>Fonte de alimentação</option>
+                        </optgroup>
+
+                        <optgroup label="Software">
+                            <option>Erro no sistema operacional</option>
+                            <option>Falha de atualização</option>
+                            <option>Aplicação não responde</option>
+                        </optgroup>
+
+                        <optgroup label="Rede">
+                            <option>Sem conexão</option>
+                            <option>Falha DNS</option>
+                            <option>Perda de pacotes</option>
+                        </optgroup>
+
+                    </select>
+
+                    <p>
+                        <label for="erro">Erro identificado:</label>
+                    </p>
+
+                    <input list="lista-erros" id="erro" name="erro">
+
+                    <datalist id="lista-erros">
+                        <option value="Tela azul">
+                        <option value="Timeout de rede">
+                        <option value="Falha DNS">
+                        <option value="Erro de autenticação">
+                        <option value="Servidor indisponível">
+                    </datalist>
+
+                </fieldset>
+
+                
+            <p>
+                
+                <input type="submit" value="Abrir Chamado">
+                
+            </p>
+
+            </form>
+
+        </section>
+
+        <section id="tabela">
+
+            <h2>Controle de Chamados Técnicos</h2>
+
+            <table border="1">
+
+                <caption>
+                    Situação atual dos chamados registrados
+                </caption>
+
+                <thead>
+
+                    <tr>
+                        <th rowspan="2">ID</th>
+                        <th rowspan="2">Responsável</th>
+                        <th colspan="2">Status</th>
+                    </tr>
+
+                    <tr>
+                        <th>Prioridade</th>
+                        <th>Situação</th>
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>101</td>
+                        <td>Carlos Silva</td>
+                        <td>Alta</td>
+                        <td>Em atendimento</td>
+                    </tr>
+
+                    <tr>
+                        <td>102</td>
+                        <td>Ana Souza</td>
+                        <td>Média</td>
+                        <td>Aguardando peças</td>
+                    </tr>
+
+                    <tr>
+                        <td>103</td>
+                        <td>Lucas Pereira</td>
+                        <td>Baixa</td>
+                        <td>Resolvido</td>
+                    </tr>
+
+                </tbody>
+
+                <tfoot>
+
+                    <tr>
+                        <td colspan="4">
+                            Total de chamados registrados: 3
+                        </td>
+                    </tr>
+
+                </tfoot>
+
+            </table>
+
+        </section>
+
+        <section id="documentacao">
+
+            <h2>Documentação Técnica</h2>
+
+            <article>
+
+                <h3>Comandos de Diagnóstico</h3>
+
+<pre><code>ping 8.8.8.8
+ipconfig /all
+tracert google.com
+netstat -an
+</code></pre>
+
+                <p>
+                    Para abrir o gerenciador de tarefas utilize
+                    <kbd>Ctrl</kbd> +
+                    <kbd>Shift</kbd> +
+                    <kbd>Esc</kbd>.
+                </p>
+
+                <p>
+                    Resultado do teste de conectividade:
+                </p>
+
+                <samp>
+                    Resposta recebida de 8.8.8.8 em 24ms
+                </samp>
+
+            </article>
+
+            <article>
+
+                <h3>Siglas Técnicas Utilizadas</h3>
+
+                <ul>
+                    <li>
+                        <abbr title="HyperText Markup Language">HTML</abbr>
+                    </li>
+
+                    <li>
+                        <abbr title="Random Access Memory">RAM</abbr>
+                    </li>
+
+                    <li>
+                        <abbr title="Internet Protocol">IP</abbr>
+                    </li>
+
+                    <li>
+                        <abbr title="Domain Name System">DNS</abbr>
+                    </li>
+
+                    <li>
+                        <abbr title="Central Processing Unit">CPU</abbr>
+                    </li>
+                </ul>
+
+            </article>
+
+        </section>
+
+        <section id="faq">
+
+            <h2>FAQ Técnico</h2>
+
+            <details>
+
+                <summary>O computador está sem acesso à internet</summary>
+
+                <p>
+                    Verifique o cabo de rede, gateway padrão e configuração DNS.
+                </p>
+
+            </details>
+
+            <details>
+
+                <summary>O sistema apresenta lentidão excessiva</summary>
+
+                <p>
+                    Analise o consumo de CPU, RAM e processos em segundo plano.
+                </p>
+
+            </details>
+
+            <details>
+
+                <summary>Falha ao acessar servidor remoto</summary>
+
+                <p>
+                    Execute testes de ping e verifique permissões de acesso.
+                </p>
+
+            </details>
+
+        </section>
+
+        <aside>
+
+            <h2>Alertas Operacionais</h2>
+
+            <p>
+                <mark>Risco elevado:</mark>
+                servidor secundário sem redundância ativa.
+            </p>
+
+            <p>
+                Backup automático programado para 23:00.
+            </p>
+
+        </aside>
+
+    </main>
+
+    <footer id="links">
+
+        <h2>Links Técnicos Externos</h2>
+
+        <ul>
+
+            <li>
+                <a href="https://developer.mozilla.org/pt-BR/" target="_blank">
+                    MDN Web Docs
+                </a>
+            </li>
+
+            <li>
+                <a href="https://www.w3.org/" target="_blank">
+                    W3C
+                </a>
+            </li>
+
+            <li>
+                <a href="https://www.cisco.com/" target="_blank">
+                    Cisco
+                </a>
+            </li>
+
+        </ul>
+
+        <p>
+            <a href="#topo">Retornar ao topo</a>
+        </p>
+
+        <p>
+            Desenvolvido para a disciplina de Criação de sites.
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
